@@ -219,7 +219,7 @@
 
             <div class="ad-buttons"><button class="btn" id="rewardedBtn">Watch Ad (+0.05 USDT)</button></div>
 
-            <button class="btn" id="mainWithdrawBtn" disabled>Reach 30.00 USDT to Withdraw</button>
+            <button class="btn" id="mainWithdrawBtn" disabled>Withdraw Will Start 2026 Anytime</button>
 
         </div>
 
@@ -237,7 +237,7 @@
 
                 <div class="balance-amount" id="withdrawBalanceDisplay">USDT 0.00</div>
 
-                <p style="color: var(--tg-theme-hint-color); margin-top: 15px;">Minimum withdrawal is 30.00 USDT.</p>
+                <p style="color: var(--tg-theme-hint-color); margin-top: 15px;">Withdraw Will Start 2026 Anytime.</p>
 
             </div>
 
@@ -249,7 +249,7 @@
 
                     <label for="paymentAddress">Your USDT Wallet Address (TRC20)</label>
 
-                    <input type="text" id="paymentAddress" placeholder="e.g., T... (TRC20 Address)">
+                    <input type="text" id="paymentAddress" placeholder="Withdraw Will Start 2026 Anytime">
 
                 </div>
 
@@ -359,7 +359,7 @@
 
             
 
-            const WITHDRAW_THRESHOLD = 30;      // 30 USDT
+                  const WITHDRAW_THRESHOLD = 30;      // 30 USDT
 
             const AD_REWARD_CENTS = 5;          // 0.05 USDT = 05 cent
 
@@ -473,13 +473,13 @@
 
                 mainWithdrawBtn.disabled = !isWithdrawalPossible;
 
-                mainWithdrawBtn.textContent = isWithdrawalPossible ? 'Go to Withdraw' : `Reach ${WITHDRAW_THRESHOLD.toFixed(2)} USDT to Withdraw`;
+                mainWithdrawBtn.textContent = isWithdrawalPossible ? 'Go to Withdraw' : `Your ${WITHDRAW_THRESHOLD.toFixed(2)} USDT Will Withdrawable In 2026`;
 
                 
 
                 finalWithdrawBtn.disabled = !isWithdrawalPossible;
 
-                finalWithdrawBtn.textContent = isWithdrawalPossible ? `Withdraw ${balanceInUSDT} USDT` : `Minimum ${WITHDRAW_THRESHOLD.toFixed(2)} USDT required`;
+                finalWithdrawBtn.textContent = isWithdrawalPossible ? `Withdraw ${balanceInUSDT} USDT` : `Available  ${WITHDRAW_THRESHOLD.toFixed(2)} USDT In 2026`;
 
                 
 
