@@ -219,7 +219,7 @@
 
             <div class="ad-buttons"><button class="btn" id="rewardedBtn">Watch Ad (+0.05 USDT)</button></div>
 
-            <button class="btn" id="mainWithdrawBtn" disabled>Withdraw Will Start 2026 Anytime</button>
+            <button class="btn" id="mainWithdrawBtn" disabled>Reach 30.00 USDT to Withdraw</button>
 
         </div>
 
@@ -237,7 +237,7 @@
 
                 <div class="balance-amount" id="withdrawBalanceDisplay">USDT 0.00</div>
 
-                <p style="color: var(--tg-theme-hint-color); margin-top: 15px;">Withdraw Will Start 2026 Anytime.</p>
+                <p style="color: var(--tg-theme-hint-color); margin-top: 15px;">Minimum withdrawal is 30.00 USDT.</p>
 
             </div>
 
@@ -249,7 +249,7 @@
 
                     <label for="paymentAddress">Your USDT Wallet Address (TRC20)</label>
 
-                    <input type="text" id="paymentAddress" placeholder="Withdraw Will Start 2026 Anytime">
+                    <input type="text" id="paymentAddress" placeholder="e.g., T... (TRC20 Address)">
 
                 </div>
 
@@ -359,7 +359,7 @@
 
             
 
-            
+            const WITHDRAW_THRESHOLD = 30;      // 30 USDT
 
             const AD_REWARD_CENTS = 5;          // 0.05 USDT = 05 cent
 
